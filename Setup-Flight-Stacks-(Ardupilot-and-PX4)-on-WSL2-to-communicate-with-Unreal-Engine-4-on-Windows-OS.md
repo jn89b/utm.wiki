@@ -2,12 +2,16 @@
 Start Up Ubuntu 20.04 and in the terminal enter the following command
 
 
-On Windows side open up Windows PowerShell and enter the following command
+On Windows side open up Windows PowerShell and enter the following command:
 ```
 ipconfig
 ```
 
-
+On Ubuntu side enter the following command: 
+```
+ip address
+```
+These two address are important for the setup of Airsim communication with WSL2 for the sake of this tutorial we will keep notate the ipconfig address as the **WSL2_ip** and for the Ubuntu side, we will notate this as **ubuntu_ip**
 
 ## PX4 
 ```
