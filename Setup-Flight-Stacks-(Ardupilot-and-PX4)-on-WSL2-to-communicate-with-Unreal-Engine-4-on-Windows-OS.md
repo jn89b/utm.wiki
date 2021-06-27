@@ -1,11 +1,12 @@
 ## IP Port connections for connection between Simulator and JASON FILE
 Start Up Ubuntu 20.04 and in the terminal enter the following command
 
-
 On Windows side open up Windows PowerShell and enter the following command:
 ```
 ipconfig
 ```
+The area underlined in red is the **WSL2_ip**
+![Windows Powershell WSL2_ip](https://github.com/jn89b/utm/blob/master/images/powershell_ip.PNG)
 
 On Ubuntu side enter the following command: 
 ```
