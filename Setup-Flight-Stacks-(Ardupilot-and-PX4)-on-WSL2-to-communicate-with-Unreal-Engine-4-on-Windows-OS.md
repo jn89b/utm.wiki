@@ -16,8 +16,6 @@ make px4_sitl_default none_iris    #make the PX4 sitl without the model
 ```
 It must be noted that you might need to install additional Python packages, just check what the terminal says and follow what they say.
 
-Afterwards open up another terminal and do the following command
-
 ## Ardupilot
 
 
