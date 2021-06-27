@@ -7,6 +7,8 @@ On Windows side open up Windows PowerShell and enter the following command
 ipconfig
 ```
 
+
+
 ## PX4 
 ```
 cd /home_directory    #go to your home directory 
