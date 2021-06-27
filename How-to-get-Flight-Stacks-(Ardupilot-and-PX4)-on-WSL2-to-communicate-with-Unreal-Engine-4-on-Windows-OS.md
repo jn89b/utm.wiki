@@ -8,6 +8,7 @@ ipconfig
 ```
 
 ## PX4 
+```
 cd /home_directory    #go to your home directory 
 git clone https://docs.px4.io/master/en/dev_setup/building_px4.html    #download the PX4 repo
 cd /PX4-Autopilot     #go to the PX4 directory 
@@ -17,7 +18,7 @@ It must be noted that you might need to install additional Python packages, just
 
 Afterwards open up another terminal and do the following command
 
-# Ardupilot
+## Ardupilot
 
 
 ## Airsim ROS
