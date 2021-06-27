@@ -6,8 +6,11 @@ Unreal Engine 4.25
 Airsim V1.5
 
 ### WSL2 Ubuntu 20.04
-ROS Noetic
-Airsim V1.5 
+ROS Noetic:
+http://wiki.ros.org/noetic/Installation/Ubuntu
 
-# PR
+Airsim V1.5
+https://microsoft.github.io/AirSim/airsim_ros_pkgs.html 
+
+# 
 
