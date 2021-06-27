@@ -16,6 +16,7 @@ ip address
 The area underlined in red is the **ubuntu_ip**
 
 ![](https://github.com/jn89b/utm/blob/master/images/linux_ip.PNG)
+
 These two address are important for the setup of Airsim communication with WSL2 for the sake of this tutorial we will keep notate the ipconfig address as the **WSL2_ip** and for the Ubuntu side, we will notate this as **ubuntu_ip**.
 
 ## PX4 
