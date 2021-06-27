@@ -9,7 +9,7 @@ Airsim V1.5
 ROS Noetic:
 http://wiki.ros.org/noetic/Installation/Ubuntu
 
-Airsim V1.5
+Airsim V1.5:
 https://microsoft.github.io/AirSim/airsim_ros_pkgs.html 
 
 # 
