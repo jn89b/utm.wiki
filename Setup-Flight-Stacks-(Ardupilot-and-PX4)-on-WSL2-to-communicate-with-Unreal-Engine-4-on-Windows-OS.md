@@ -32,7 +32,9 @@ It must be noted that you might need to install additional Python packages, just
 Follow procedure to build Ardupilot:
 https://ardupilot.org/dev/docs/building-setup-linux.html
 
-
+After that in the Ubuntu terminal run ip address show 
+![](https://github.com/jn89b/utm/blob/master/images/image.png) 
+For the underlined red line in your jason file copy that address and paste it into your "UDPIP" address of your jason file for AirSim this will allow Airsim to connect to Ardupilot, which is ran in the Ubuntu Virtual Machine
 
 ## Airsim ROS
 Open another terminal 
