@@ -37,6 +37,7 @@ After that in the Ubuntu terminal run ip address show
 For the underlined red line in your jason file copy that address and paste it into your "UDPIP" address of your jason file for AirSim this will allow Airsim to connect to Ardupilot, which is ran in the Ubuntu Virtual Machine
 
 ## Airsim ROS
+Need to launch PX4 with make sitl px4 none before running ROS to get the connections to work
 Open another terminal 
 ```
 cd Airsim/ros 
